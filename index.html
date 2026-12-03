@@ -1,12 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Henkilökohtainen ohjelmointiportfolio">
+    <title>Portfolio | Oma nimi</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1>Portfolio</h1>
-    <a href="./fanikauppa/index.html">Fanikauppa</a>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Portfolio<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#about">Minusta</a>
+                <a href="#skills">Osaaminen</a>
+                <a href="#projects">Projektit</a>
+                <a href="#contact">Yhteystiedot</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">TERVETULOA PORTFOLIOONI</p>
+                <h1>Hei, olen <span>Oma nimi.</span></h1>
+                <h2>Ohjelmoinnista kiinnostunut kehittäjä.</h2>
+                <p class="hero-description">
+                    Tervetuloa portfoliooni! Täältä löydät tietoa minusta,
+                    osaamisestani sekä erilaisista tekemistäni projekteista.
+                </p>
+
+                <a href="#projects" class="button">Tutustu projekteihini <span>→</span></a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-card">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                    <p>Learning by doing.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span class="section-number">01 /</span>
+                <h2>Minusta</h2>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">👨‍💻</div>
+                <div>
+                    <h3>Kuka olen?</h3>
+                    <p>
+                        Kirjoita tähän lyhyt esittely itsestäsi. Voit kertoa
+                        esimerkiksi kuka olet, mitä opiskelet, millaisesta
+                        ohjelmoinnista olet kiinnostunut ja mitä haluaisit
+                        tulevaisuudessa oppia.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <span class="section-number">02 /</span>
+                <h2>Osaaminen</h2>
+            </div>
+
+            <p class="section-description">
+                Ohjelmointikielet, työkalut ja teknologiat, joita osaan käyttää.
+            </p>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">&lt;/&gt;</span>
+                    <h3>HTML</h3>
+                    <p>Lisää kuvaus</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">#</span>
+                    <h3>CSS</h3>
+                    <p>Lisää kuvaus</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">JS</span>
+                    <h3>JavaScript</h3>
+                    <p>Lisää kuvaus</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">{ }</span>
+                    <h3>Lisää kieli</h3>
+                    <p>Lisää kuvaus</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <span class="section-number">03 /</span>
+                <h2>Projektit</h2>
+            </div>
+
+            <p class="section-description">
+                Tässä muutamia tekemiäni projekteja.
+            </p>
+
+            <div class="projects-grid">
+
+                <a href="./fanikauppa/index.html" class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Verkkosivusto</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                    <h3>Fanikauppa</h3>
+                    <p>Oma fanikauppaprojektini.</p>
+                    <span class="project-link">Tutustu projektiin →</span>
+                </a>
+
+                <a href="https://notesdemo.jaskar24.treok.io/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Sovellus</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                    <h3>Notesdemo</h3>
+                    <p>Muistiinpanoihin liittyvä projektini.</p>
+                    <span class="project-link">Tutustu projektiin →</span>
+                </a>
+
+                <a href="https://gigs.jaskar24.treok.io/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Verkkosovellus</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                    <h3>Keikkainfo</h3>
+                    <p>Keikkoihin liittyvä verkkosovellus.</p>
+                    <span class="project-link">Tutustu projektiin →</span>
+                </a>
+
+                <div class="project-card empty-project">
+                    <div class="project-top">
+                        <span class="project-tag">Tulossa</span>
+                        <span class="project-arrow">+</span>
+                    </div>
+                    <h3>Uusi projekti</h3>
+                    <p>Lisää tähän seuraava projektisi.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="section-heading">
+                <span class="section-number">04 /</span>
+                <h2>Yhteystiedot</h2>
+            </div>
+
+            <div class="contact-card">
+                <h3>Ota yhteyttä!</h3>
+                <p>
+                    Lisää tähän esimerkiksi sähköpostiosoitteesi
+                    tai muita yhteystietojasi.
+                </p>
+                <a href="mailto:oma@email.com" class="button">
+                    Lähetä sähköpostia →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Oma nimi. Kaikki oikeudet pidätetään.</p>
+        <a href="#">Takaisin ylös ↑</a>
+    </footer>
+
 </body>
 </html>
