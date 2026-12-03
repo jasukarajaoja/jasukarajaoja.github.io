@@ -29,6 +29,9 @@ a {
     --border: #292c34;
 }
 
+img {
+    width: 100px;
+}
 
 /* NAVIGATION */
 
